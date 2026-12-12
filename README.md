@@ -8,7 +8,7 @@ when a version is published.
 
 | | |
 |---|---|
-| Source | <http://purl.obolibrary.org/obo/uo.owl> |
+| Source | <https://purl.obolibrary.org/obo/uo.owl> |
 | Ontology IRI | `http://purl.obolibrary.org/obo/uo.owl` |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
