@@ -1,0 +1,21 @@
+# Ontoshire publishing manifest — a MIRROR.
+#
+# This repository contains no RDF. UO — Units of Measurement Ontology is published by
+# somebody else; the manifest names their canonical URL and Ontoshire fetches
+# it unchanged at publish time. Nothing here is a fork, and nothing here is
+# maintained by Ontoshire.
+#
+# Source:  http://purl.obolibrary.org/obo/uo.owl
+# Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<> a dcat:Catalog ;
+    dcat:dataset <#onto> .
+
+<#onto> a dcat:Dataset ;
+    dcterms:title "UO — Units of Measurement Ontology" ;
+    dcterms:identifier <http://purl.obolibrary.org/obo/uo.owl> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:distribution [ dcat:downloadURL <http://purl.obolibrary.org/obo/uo.owl> ] .
